@@ -1,0 +1,14 @@
+TOZA ASAL — IMAGE SOURCES
+
+Unsplash:
+1. https://unsplash.com/photos/a-jar-of-honey-sits-next-to-a-bowl-of-honey-X7d2jpGtiZM
+2. https://unsplash.com/photos/honey-container-beside-clear-glass-jars-7iwvAAxSVnI
+3. https://unsplash.com/s/photos/honey-jars
+4. https://unsplash.com/s/photos/honey-jar
+5. https://unsplash.com/s/photos/bee-honey
+
+Pexels:
+6. https://www.pexels.com/photo/artisanal-honey-jars-with-honeycomb-outdoors-35042437/
+7. https://www.pexels.com/photo/close-up-of-honeycomb-with-bee-and-honey-jars-35042438/
+
+The current demo uses Unsplash image CDN URLs in index.html. Photos are not bundled locally in this ZIP.
